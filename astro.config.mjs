@@ -43,8 +43,8 @@ export default defineConfig({
         "img-src 'self' data:",
         "font-src 'self'",
 
-        // Formspree and Cloudflare Turnstile
-        "connect-src 'self' https://formspree.io https://challenges.cloudflare.com",
+        // Formspree, Cloudflare Turnstile, and GoatCounter
+        "connect-src 'self' https://formspree.io https://challenges.cloudflare.com https://ortheyus.goatcounter.com",
         "form-action 'self' https://formspree.io",
 
         // YouTube and Cloudflare Turnstile
@@ -53,11 +53,12 @@ export default defineConfig({
         "upgrade-insecure-requests",
       ],
 
-      // Cloudflare Turnstile
+      // Cloudflare Turnstile and GoatCounter scripts
       scriptDirective: {
         resources: [
           "'self'",
           "https://challenges.cloudflare.com",
+          "https://gc.zgo.at"
         ],
       },
 
